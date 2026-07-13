@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://btwx8fmrxaq1k"
+path="res://.godot/imported/CampfireLand.wav-08bf0b7539817a16e706b98c761ecb26.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/CampfireLand.wav"
+dest_files=["res://.godot/imported/CampfireLand.wav-08bf0b7539817a16e706b98c761ecb26.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

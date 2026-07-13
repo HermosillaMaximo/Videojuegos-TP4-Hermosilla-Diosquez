@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://d1afej4ful5x6"
+path="res://.godot/imported/pSphere1.obj-5335a58a8b0950df68c5d8f1af2a5aa5.mesh"
+
+[deps]
+
+files=["res://.godot/imported/pSphere1.obj-5335a58a8b0950df68c5d8f1af2a5aa5.mesh"]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Kickstarter Exclusive Demo Assets/Mesh/pSphere1.obj"
+dest_files=["res://.godot/imported/pSphere1.obj-5335a58a8b0950df68c5d8f1af2a5aa5.mesh", "res://.godot/imported/pSphere1.obj-5335a58a8b0950df68c5d8f1af2a5aa5.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

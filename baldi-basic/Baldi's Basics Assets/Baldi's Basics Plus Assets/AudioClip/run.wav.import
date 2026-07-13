@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://n2srftqxavyq"
+path="res://.godot/imported/run.wav-3de3eb626d2ac5e1df33a9e87888ea31.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/run.wav"
+dest_files=["res://.godot/imported/run.wav-3de3eb626d2ac5e1df33a9e87888ea31.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

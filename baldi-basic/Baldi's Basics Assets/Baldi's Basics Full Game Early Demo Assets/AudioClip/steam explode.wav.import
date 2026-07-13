@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://x7cre7xpuq3e"
+path="res://.godot/imported/steam explode.wav-d705fb46c6a736a74d2d0bf261c13f72.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Full Game Early Demo Assets/AudioClip/steam explode.wav"
+dest_files=["res://.godot/imported/steam explode.wav-d705fb46c6a736a74d2d0bf261c13f72.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

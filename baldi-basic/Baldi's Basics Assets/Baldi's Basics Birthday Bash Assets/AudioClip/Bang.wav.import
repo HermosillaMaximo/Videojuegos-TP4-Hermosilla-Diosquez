@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bkwm1ko7avx6"
+path="res://.godot/imported/Bang.wav-c91d83d97c19ed03d8882430e8b0b76f.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Birthday Bash Assets/AudioClip/Bang.wav"
+dest_files=["res://.godot/imported/Bang.wav-c91d83d97c19ed03d8882430e8b0b76f.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

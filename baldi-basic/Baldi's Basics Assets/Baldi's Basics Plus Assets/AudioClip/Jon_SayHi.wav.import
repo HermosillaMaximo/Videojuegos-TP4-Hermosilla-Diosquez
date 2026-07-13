@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cyhl2kpmyd6mt"
+path="res://.godot/imported/Jon_SayHi.wav-e4b6894e1a2fc51c890c26f729dc0724.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/Jon_SayHi.wav"
+dest_files=["res://.godot/imported/Jon_SayHi.wav-e4b6894e1a2fc51c890c26f729dc0724.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

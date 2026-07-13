@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://l0ocbic1saah"
+path="res://.godot/imported/Explosion.wav-afa759a52be6d888e5edfc2d8e59fccd.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/Explosion.wav"
+dest_files=["res://.godot/imported/Explosion.wav-afa759a52be6d888e5edfc2d8e59fccd.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

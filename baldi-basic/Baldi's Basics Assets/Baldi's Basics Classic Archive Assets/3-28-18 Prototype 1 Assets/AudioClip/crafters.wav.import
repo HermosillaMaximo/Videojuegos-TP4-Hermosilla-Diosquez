@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://mixqmkpt3jys"
+path="res://.godot/imported/crafters.wav-d0ad6014f8674465f92fe66d9c2f0893.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Classic Archive Assets/3-28-18 Prototype 1 Assets/AudioClip/crafters.wav"
+dest_files=["res://.godot/imported/crafters.wav-d0ad6014f8674465f92fe66d9c2f0893.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

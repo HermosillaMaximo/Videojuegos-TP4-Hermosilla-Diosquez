@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dygkbjyf5gv6r"
+path="res://.godot/imported/BAL_Tutorial_Stickers_0.wav-3d5da44fb415da35da9424be97a26c13.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/BAL_Tutorial_Stickers_0.wav"
+dest_files=["res://.godot/imported/BAL_Tutorial_Stickers_0.wav-3d5da44fb415da35da9424be97a26c13.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

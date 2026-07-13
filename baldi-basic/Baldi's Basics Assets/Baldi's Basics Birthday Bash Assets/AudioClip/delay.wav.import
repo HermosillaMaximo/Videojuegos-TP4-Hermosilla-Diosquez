@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://j383spaqajml"
+path="res://.godot/imported/delay.wav-61fb336362fe259486963f692e4dfbfc.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Birthday Bash Assets/AudioClip/delay.wav"
+dest_files=["res://.godot/imported/delay.wav-61fb336362fe259486963f692e4dfbfc.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

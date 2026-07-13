@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c8os0ai3lxt2g"
+path="res://.godot/imported/GrapplingHookClang.wav-c02a9a66ce5d165a90c24820ecd4680d.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Full Game Early Demo Assets/AudioClip/GrapplingHookClang.wav"
+dest_files=["res://.godot/imported/GrapplingHookClang.wav-c02a9a66ce5d165a90c24820ecd4680d.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

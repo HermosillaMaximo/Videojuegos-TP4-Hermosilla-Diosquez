@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://3kfmnovnog63"
+path="res://.godot/imported/Ben_Nope.wav-1cefd9e737f256bd2ec1598f9b231a11.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/Ben_Nope.wav"
+dest_files=["res://.godot/imported/Ben_Nope.wav-1cefd9e737f256bd2ec1598f9b231a11.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cqtyg7oe6h8p7"
+path="res://.godot/imported/PT_LetsPlay.wav-3f3c637b7d9f6d4090592140a9e519e0.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Kickstarter Exclusive Demo Assets/AudioClip/PT_LetsPlay.wav"
+dest_files=["res://.godot/imported/PT_LetsPlay.wav-3f3c637b7d9f6d4090592140a9e519e0.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

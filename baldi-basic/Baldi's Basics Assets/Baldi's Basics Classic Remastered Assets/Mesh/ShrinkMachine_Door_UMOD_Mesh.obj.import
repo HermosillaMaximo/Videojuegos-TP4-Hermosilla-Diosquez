@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://vidh5up2x7qg"
+path="res://.godot/imported/ShrinkMachine_Door_UMOD_Mesh.obj-8474786489860f36cfd9d63788cc14cd.mesh"
+
+[deps]
+
+files=["res://.godot/imported/ShrinkMachine_Door_UMOD_Mesh.obj-8474786489860f36cfd9d63788cc14cd.mesh"]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Classic Remastered Assets/Mesh/ShrinkMachine_Door_UMOD_Mesh.obj"
+dest_files=["res://.godot/imported/ShrinkMachine_Door_UMOD_Mesh.obj-8474786489860f36cfd9d63788cc14cd.mesh", "res://.godot/imported/ShrinkMachine_Door_UMOD_Mesh.obj-8474786489860f36cfd9d63788cc14cd.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

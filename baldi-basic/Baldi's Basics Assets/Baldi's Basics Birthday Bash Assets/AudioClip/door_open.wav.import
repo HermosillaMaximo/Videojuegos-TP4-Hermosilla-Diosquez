@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dbu0bmtffcsu4"
+path="res://.godot/imported/door_open.wav-ef29456f3c533a06fe60162e8fe58605.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Birthday Bash Assets/AudioClip/door_open.wav"
+dest_files=["res://.godot/imported/door_open.wav-ef29456f3c533a06fe60162e8fe58605.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

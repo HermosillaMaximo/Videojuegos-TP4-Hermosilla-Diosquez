@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bii5qma5su05s"
+path="res://.godot/imported/BalloonBuster_Pulley.wav-fc04c36da0408a106c1a45f61de45246.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/BalloonBuster_Pulley.wav"
+dest_files=["res://.godot/imported/BalloonBuster_Pulley.wav-fc04c36da0408a106c1a45f61de45246.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

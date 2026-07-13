@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dhry5v551o2di"
+path="res://.godot/imported/CornerCylinder_Mesh.obj-09a89792ae28af431753c706aa1ec2de.mesh"
+
+[deps]
+
+files=["res://.godot/imported/CornerCylinder_Mesh.obj-09a89792ae28af431753c706aa1ec2de.mesh"]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/Mesh/CornerCylinder_Mesh.obj"
+dest_files=["res://.godot/imported/CornerCylinder_Mesh.obj-09a89792ae28af431753c706aa1ec2de.mesh", "res://.godot/imported/CornerCylinder_Mesh.obj-09a89792ae28af431753c706aa1ec2de.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

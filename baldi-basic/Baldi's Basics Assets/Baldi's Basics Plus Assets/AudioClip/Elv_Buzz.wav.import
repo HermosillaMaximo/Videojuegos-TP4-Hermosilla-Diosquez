@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cx7g18npoj28a"
+path="res://.godot/imported/Elv_Buzz.wav-ad4d0b1148608ffc79c62e8a2f8dbd8a.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/Elv_Buzz.wav"
+dest_files=["res://.godot/imported/Elv_Buzz.wav-ad4d0b1148608ffc79c62e8a2f8dbd8a.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

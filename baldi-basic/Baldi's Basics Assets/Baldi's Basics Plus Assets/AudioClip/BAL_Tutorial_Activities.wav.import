@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cl36s1yr0tly1"
+path="res://.godot/imported/BAL_Tutorial_Activities.wav-1d0a8fe5af863b6d48b09f17ab8dc19c.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/BAL_Tutorial_Activities.wav"
+dest_files=["res://.godot/imported/BAL_Tutorial_Activities.wav-1d0a8fe5af863b6d48b09f17ab8dc19c.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

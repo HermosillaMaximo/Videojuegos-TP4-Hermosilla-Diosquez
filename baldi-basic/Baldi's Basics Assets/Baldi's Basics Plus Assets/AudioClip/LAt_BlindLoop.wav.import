@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://is7iqayu5opw"
+path="res://.godot/imported/LAt_BlindLoop.wav-b2b6a280052e5966e2ebd705d37fb14d.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/LAt_BlindLoop.wav"
+dest_files=["res://.godot/imported/LAt_BlindLoop.wav-b2b6a280052e5966e2ebd705d37fb14d.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

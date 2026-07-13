@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://ddeal8miypdgc"
+path="res://.godot/imported/Test.wav-fdef4426dd5d6f65df3c03af8bafddfa.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Kickstarter Exclusive Demo Assets/AudioClip/Test.wav"
+dest_files=["res://.godot/imported/Test.wav-fdef4426dd5d6f65df3c03af8bafddfa.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

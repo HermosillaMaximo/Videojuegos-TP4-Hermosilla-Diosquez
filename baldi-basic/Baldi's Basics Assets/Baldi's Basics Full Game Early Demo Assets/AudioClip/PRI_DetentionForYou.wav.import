@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bw5df7tqpvvdl"
+path="res://.godot/imported/PRI_DetentionForYou.wav-2edcc2cfbf622ba9fdb0e0bc62005d7a.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Full Game Early Demo Assets/AudioClip/PRI_DetentionForYou.wav"
+dest_files=["res://.godot/imported/PRI_DetentionForYou.wav-2edcc2cfbf622ba9fdb0e0bc62005d7a.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

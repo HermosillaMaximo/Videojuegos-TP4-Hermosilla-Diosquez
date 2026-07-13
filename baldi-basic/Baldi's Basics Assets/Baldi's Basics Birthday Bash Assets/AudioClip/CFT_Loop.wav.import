@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dmm4knpgim43"
+path="res://.godot/imported/CFT_Loop.wav-e6f7024af3621a42948e7a215b5ccf56.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Birthday Bash Assets/AudioClip/CFT_Loop.wav"
+dest_files=["res://.godot/imported/CFT_Loop.wav-e6f7024af3621a42948e7a215b5ccf56.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

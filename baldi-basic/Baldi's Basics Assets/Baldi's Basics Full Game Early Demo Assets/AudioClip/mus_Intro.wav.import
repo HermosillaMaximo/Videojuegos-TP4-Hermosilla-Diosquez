@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://xly0ybgeykm3"
+path="res://.godot/imported/mus_Intro.wav-8db374f9593110c7b548315ed3d46b71.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Full Game Early Demo Assets/AudioClip/mus_Intro.wav"
+dest_files=["res://.godot/imported/mus_Intro.wav-8db374f9593110c7b548315ed3d46b71.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

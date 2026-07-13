@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bf5ovombwyokj"
+path="res://.godot/imported/DrR_TryAgain.wav-3297b0e1e87468465a905c65d649c7ec.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/DrR_TryAgain.wav"
+dest_files=["res://.godot/imported/DrR_TryAgain.wav-3297b0e1e87468465a905c65d649c7ec.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

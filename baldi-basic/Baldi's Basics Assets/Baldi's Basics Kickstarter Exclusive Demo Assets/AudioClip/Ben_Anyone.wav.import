@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://byf8y0p4t4ppq"
+path="res://.godot/imported/Ben_Anyone.wav-1cd27d52f3f5824f2f289d28ef9b4775.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Kickstarter Exclusive Demo Assets/AudioClip/Ben_Anyone.wav"
+dest_files=["res://.godot/imported/Ben_Anyone.wav-1cd27d52f3f5824f2f289d28ef9b4775.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

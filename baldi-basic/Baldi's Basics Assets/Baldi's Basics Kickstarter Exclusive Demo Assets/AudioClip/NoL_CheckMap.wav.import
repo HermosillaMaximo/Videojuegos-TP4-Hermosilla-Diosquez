@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dr46fta3jqhqf"
+path="res://.godot/imported/NoL_CheckMap.wav-167b1745a4607cf7677921576e47e4c9.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Kickstarter Exclusive Demo Assets/AudioClip/NoL_CheckMap.wav"
+dest_files=["res://.godot/imported/NoL_CheckMap.wav-167b1745a4607cf7677921576e47e4c9.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

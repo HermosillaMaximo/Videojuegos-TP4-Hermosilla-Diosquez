@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://be305o0ujatiq"
+path="res://.godot/imported/CashBell.wav-6160ed2dc37c2e0f1ab404bbf3c2287a.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/CashBell.wav"
+dest_files=["res://.godot/imported/CashBell.wav-6160ed2dc37c2e0f1ab404bbf3c2287a.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

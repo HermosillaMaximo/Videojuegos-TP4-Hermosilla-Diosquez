@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bhft7rbcdo1k5"
+path="res://.godot/imported/Ben_Spit_Scream.wav-3e75a345a8d956c871bec305a8d72960.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics - Challenges Demo Assets/AudioClip/Ben_Spit_Scream.wav"
+dest_files=["res://.godot/imported/Ben_Spit_Scream.wav-3e75a345a8d956c871bec305a8d72960.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://drr1iawns5n7n"
+path="res://.godot/imported/BAL_Math_Divided.wav-3687679e827584142e3d9e7b86819c6e.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Classic Archive Assets/3-30-18 Prototype 1 Assets/AudioClip/BAL_Math_Divided.wav"
+dest_files=["res://.godot/imported/BAL_Math_Divided.wav-3687679e827584142e3d9e7b86819c6e.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cwc3sldegqfsc"
+path="res://.godot/imported/PT_2.wav-045d3648f9c81c653475b9822a486d1e.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics - Challenges Demo Assets/AudioClip/PT_2.wav"
+dest_files=["res://.godot/imported/PT_2.wav-045d3648f9c81c653475b9822a486d1e.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

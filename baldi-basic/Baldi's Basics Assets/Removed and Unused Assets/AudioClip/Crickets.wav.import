@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://nir7koeymq45"
+path="res://.godot/imported/Crickets.wav-f8cb2113bd39f3306288fcd6ab3c6ec6.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Removed and Unused Assets/AudioClip/Crickets.wav"
+dest_files=["res://.godot/imported/Crickets.wav-f8cb2113bd39f3306288fcd6ab3c6ec6.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

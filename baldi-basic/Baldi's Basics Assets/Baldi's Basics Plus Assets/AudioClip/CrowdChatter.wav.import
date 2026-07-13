@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c87divo55o0fb"
+path="res://.godot/imported/CrowdChatter.wav-36285d5d2e392046267a78a0f2ad7973.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/CrowdChatter.wav"
+dest_files=["res://.godot/imported/CrowdChatter.wav-36285d5d2e392046267a78a0f2ad7973.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

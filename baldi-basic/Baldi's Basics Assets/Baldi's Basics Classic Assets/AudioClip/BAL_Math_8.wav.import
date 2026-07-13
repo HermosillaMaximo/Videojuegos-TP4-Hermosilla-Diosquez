@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://5642fyyjr7x6"
+path="res://.godot/imported/BAL_Math_8.wav-0727fc28a0250c1962d2bd8b1484184a.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Classic Assets/AudioClip/BAL_Math_8.wav"
+dest_files=["res://.godot/imported/BAL_Math_8.wav-0727fc28a0250c1962d2bd8b1484184a.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

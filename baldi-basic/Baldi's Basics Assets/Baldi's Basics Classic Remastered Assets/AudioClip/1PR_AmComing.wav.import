@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cth3nwk5403kn"
+path="res://.godot/imported/1PR_AmComing.wav-a2dabd5f1019c240ca67c8848e6fd3b1.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Classic Remastered Assets/AudioClip/1PR_AmComing.wav"
+dest_files=["res://.godot/imported/1PR_AmComing.wav-a2dabd5f1019c240ca67c8848e6fd3b1.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

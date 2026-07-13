@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dtvbxfxrej6lp"
+path="res://.godot/imported/Crane_Running.wav-524c182506c6103a92907d102674ac94.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/Crane_Running.wav"
+dest_files=["res://.godot/imported/Crane_Running.wav-524c182506c6103a92907d102674ac94.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

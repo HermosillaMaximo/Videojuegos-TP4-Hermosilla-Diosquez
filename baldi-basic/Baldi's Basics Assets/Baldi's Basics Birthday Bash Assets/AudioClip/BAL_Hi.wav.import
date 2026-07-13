@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dl3mo4a4kdv4s"
+path="res://.godot/imported/BAL_Hi.wav-83f859858624d288caf0055abb701af5.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Birthday Bash Assets/AudioClip/BAL_Hi.wav"
+dest_files=["res://.godot/imported/BAL_Hi.wav-83f859858624d288caf0055abb701af5.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

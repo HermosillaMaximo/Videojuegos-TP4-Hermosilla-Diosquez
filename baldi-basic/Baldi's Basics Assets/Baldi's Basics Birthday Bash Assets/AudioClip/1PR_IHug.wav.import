@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://ctj2oc2q2r3kw"
+path="res://.godot/imported/1PR_IHug.wav-745a2ba557c84cd40a9217ab4f6ffa05.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Birthday Bash Assets/AudioClip/1PR_IHug.wav"
+dest_files=["res://.godot/imported/1PR_IHug.wav-745a2ba557c84cd40a9217ab4f6ffa05.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

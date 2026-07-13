@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cfundycivfuv7"
+path="res://.godot/imported/Lose_Creepy.wav-7bd15b4eafb866a265c36e9f56a4051c.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics - Challenges Demo Assets/AudioClip/Lose_Creepy.wav"
+dest_files=["res://.godot/imported/Lose_Creepy.wav-7bd15b4eafb866a265c36e9f56a4051c.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

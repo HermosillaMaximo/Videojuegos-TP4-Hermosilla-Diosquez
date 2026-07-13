@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dtse2ccodh1lr"
+path="res://.godot/imported/ItemPickup.wav-b388e95d4f7bb33eab2e0efcf07aee70.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/ItemPickup.wav"
+dest_files=["res://.godot/imported/ItemPickup.wav-b388e95d4f7bb33eab2e0efcf07aee70.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

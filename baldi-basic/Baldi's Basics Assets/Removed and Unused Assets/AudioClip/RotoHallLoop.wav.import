@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://essi7baw4fcl"
+path="res://.godot/imported/RotoHallLoop.wav-2f2c14c66f70a1dac379c5b9db8853b3.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Removed and Unused Assets/AudioClip/RotoHallLoop.wav"
+dest_files=["res://.godot/imported/RotoHallLoop.wav-2f2c14c66f70a1dac379c5b9db8853b3.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

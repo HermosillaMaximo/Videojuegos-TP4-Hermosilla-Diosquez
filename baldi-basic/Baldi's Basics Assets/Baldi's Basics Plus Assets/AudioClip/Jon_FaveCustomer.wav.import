@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://defw3om80epam"
+path="res://.godot/imported/Jon_FaveCustomer.wav-4f4b1bc267174b12f4c0a8e092d510af.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/Jon_FaveCustomer.wav"
+dest_files=["res://.godot/imported/Jon_FaveCustomer.wav-4f4b1bc267174b12f4c0a8e092d510af.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

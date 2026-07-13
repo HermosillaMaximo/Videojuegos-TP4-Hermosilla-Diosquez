@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://np7fpihi1xgy"
+path="res://.godot/imported/B_NoItems.wav-8f661b2118ddfca84a70f063b32fe4cd.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Classic Archive Assets/3-30-18 Prototype 2 Assets/AudioClip/B_NoItems.wav"
+dest_files=["res://.godot/imported/B_NoItems.wav-8f661b2118ddfca84a70f063b32fe4cd.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

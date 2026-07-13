@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://v7kg8utylpbv"
+path="res://.godot/imported/BAL_FarmIntro2.wav-2b337cb4874f2c680dfb2b0d9d7016ac.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Removed and Unused Assets/AudioClip/BAL_FarmIntro2.wav"
+dest_files=["res://.godot/imported/BAL_FarmIntro2.wav-2b337cb4874f2c680dfb2b0d9d7016ac.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

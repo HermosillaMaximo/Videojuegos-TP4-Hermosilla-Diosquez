@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://de1xjy0f7pvgf"
+path="res://.godot/imported/WaterSlurp.wav-3b9f4f4b4b650de9240360f762e70fc4.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Classic Remastered Assets/AudioClip/WaterSlurp.wav"
+dest_files=["res://.godot/imported/WaterSlurp.wav-3b9f4f4b4b650de9240360f762e70fc4.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

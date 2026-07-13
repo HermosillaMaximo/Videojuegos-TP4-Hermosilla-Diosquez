@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bcbone0cyyy6b"
+path="res://.godot/imported/Lose_Buzz.wav-28ef45289bf18e9407c552153a145afb.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Classic Remastered Assets/AudioClip/Lose_Buzz.wav"
+dest_files=["res://.godot/imported/Lose_Buzz.wav-28ef45289bf18e9407c552153a145afb.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

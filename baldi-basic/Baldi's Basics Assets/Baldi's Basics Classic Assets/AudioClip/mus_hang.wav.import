@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cm6iskw6j2iwa"
+path="res://.godot/imported/mus_hang.wav-edd18412773360799219ec862f921add.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Classic Assets/AudioClip/mus_hang.wav"
+dest_files=["res://.godot/imported/mus_hang.wav-edd18412773360799219ec862f921add.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

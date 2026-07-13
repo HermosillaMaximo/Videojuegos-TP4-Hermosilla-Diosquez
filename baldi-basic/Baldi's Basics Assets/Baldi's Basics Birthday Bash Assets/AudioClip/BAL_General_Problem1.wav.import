@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cxbh2x2ac6eo1"
+path="res://.godot/imported/BAL_General_Problem1.wav-cf87991696452aaa5a4976ee62c4bbd4.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Birthday Bash Assets/AudioClip/BAL_General_Problem1.wav"
+dest_files=["res://.godot/imported/BAL_General_Problem1.wav-cf87991696452aaa5a4976ee62c4bbd4.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

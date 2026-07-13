@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://be80yut028330"
+path="res://.godot/imported/NoSquee.wav-c3182d6519a482855bd02ec83e95c1d6.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/NoSquee.wav"
+dest_files=["res://.godot/imported/NoSquee.wav-c3182d6519a482855bd02ec83e95c1d6.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

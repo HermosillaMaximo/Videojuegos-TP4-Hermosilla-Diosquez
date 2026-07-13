@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://biym8wj4co35m"
+path="res://.godot/imported/PT_Sad.wav-494ff2a86995b0fd05e54d2441227a3e.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Full Game Early Demo Assets/AudioClip/PT_Sad.wav"
+dest_files=["res://.godot/imported/PT_Sad.wav-494ff2a86995b0fd05e54d2441227a3e.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

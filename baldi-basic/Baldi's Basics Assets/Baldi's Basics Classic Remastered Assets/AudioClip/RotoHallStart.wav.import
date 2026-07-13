@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c1b5hhg1vn8y"
+path="res://.godot/imported/RotoHallStart.wav-3a7ad44caac71899a9edeb6352ce6d43.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Classic Remastered Assets/AudioClip/RotoHallStart.wav"
+dest_files=["res://.godot/imported/RotoHallStart.wav-3a7ad44caac71899a9edeb6352ce6d43.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

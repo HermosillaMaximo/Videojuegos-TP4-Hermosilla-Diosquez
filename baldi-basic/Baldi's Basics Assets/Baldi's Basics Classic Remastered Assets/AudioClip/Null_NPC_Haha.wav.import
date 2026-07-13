@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dkt6fpvd5bk8c"
+path="res://.godot/imported/Null_NPC_Haha.wav-49d274e60dbc38333afc2cfb8278a69c.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Classic Remastered Assets/AudioClip/Null_NPC_Haha.wav"
+dest_files=["res://.godot/imported/Null_NPC_Haha.wav-49d274e60dbc38333afc2cfb8278a69c.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

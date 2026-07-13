@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://vbru5105mjgp"
+path="res://.godot/imported/Ben_FeastEyes.wav-6975c2fe728b3f42d30ad13c0d604fbc.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/Ben_FeastEyes.wav"
+dest_files=["res://.godot/imported/Ben_FeastEyes.wav-6975c2fe728b3f42d30ad13c0d604fbc.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

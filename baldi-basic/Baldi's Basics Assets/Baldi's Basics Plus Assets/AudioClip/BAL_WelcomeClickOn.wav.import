@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c7mq2ejpyoa6k"
+path="res://.godot/imported/BAL_WelcomeClickOn.wav-a549255d5afb3d34122554c8f2ba1c98.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/BAL_WelcomeClickOn.wav"
+dest_files=["res://.godot/imported/BAL_WelcomeClickOn.wav-a549255d5afb3d34122554c8f2ba1c98.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://de5pjepgxkw3r"
+path="res://.godot/imported/DrR_SessionNotOver.wav-f4b81bd0252303b699fda46b5fdc07d3.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/DrR_SessionNotOver.wav"
+dest_files=["res://.godot/imported/DrR_SessionNotOver.wav-f4b81bd0252303b699fda46b5fdc07d3.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

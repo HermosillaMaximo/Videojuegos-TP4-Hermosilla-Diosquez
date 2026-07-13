@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c2drqu1fea3qt"
+path="res://.godot/imported/BAL_Count9.wav-ebec2c424ac71cb3e4b66e939c61cd27.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/BAL_Count9.wav"
+dest_files=["res://.godot/imported/BAL_Count9.wav-ebec2c424ac71cb3e4b66e939c61cd27.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

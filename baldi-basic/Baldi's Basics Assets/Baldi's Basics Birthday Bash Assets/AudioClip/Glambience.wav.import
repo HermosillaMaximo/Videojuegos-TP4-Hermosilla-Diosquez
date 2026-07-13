@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://ccq4kckvo666s"
+path="res://.godot/imported/Glambience.wav-33d1baf211e10d7422a10f9bab037c91.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Birthday Bash Assets/AudioClip/Glambience.wav"
+dest_files=["res://.godot/imported/Glambience.wav-33d1baf211e10d7422a10f9bab037c91.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

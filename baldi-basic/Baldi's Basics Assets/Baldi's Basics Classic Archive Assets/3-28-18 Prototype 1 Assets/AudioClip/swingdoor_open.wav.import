@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://csg4ibejhunt8"
+path="res://.godot/imported/swingdoor_open.wav-5ba886b0c2bb8d6d503cd35e7886c78b.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Classic Archive Assets/3-28-18 Prototype 1 Assets/AudioClip/swingdoor_open.wav"
+dest_files=["res://.godot/imported/swingdoor_open.wav-5ba886b0c2bb8d6d503cd35e7886c78b.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

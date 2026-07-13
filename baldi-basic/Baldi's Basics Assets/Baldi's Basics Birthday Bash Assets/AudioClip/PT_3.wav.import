@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cp8sncr2asi1q"
+path="res://.godot/imported/PT_3.wav-97bebdd845f6b6d6348e785a7699e9cf.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Birthday Bash Assets/AudioClip/PT_3.wav"
+dest_files=["res://.godot/imported/PT_3.wav-97bebdd845f6b6d6348e785a7699e9cf.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

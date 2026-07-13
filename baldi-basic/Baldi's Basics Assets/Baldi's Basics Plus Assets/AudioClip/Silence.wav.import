@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c37niwuhuad4n"
+path="res://.godot/imported/Silence.wav-eadc2eddd0d0768b99d59f91c2d7b243.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/Silence.wav"
+dest_files=["res://.godot/imported/Silence.wav-eadc2eddd0d0768b99d59f91c2d7b243.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://daiv437jdq0qo"
+path="res://.godot/imported/Null_NPC_Stop.wav-9b90fc9ab0030401f8bf634d3ab200e6.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Classic Remastered Assets/AudioClip/Null_NPC_Stop.wav"
+dest_files=["res://.godot/imported/Null_NPC_Stop.wav-9b90fc9ab0030401f8bf634d3ab200e6.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

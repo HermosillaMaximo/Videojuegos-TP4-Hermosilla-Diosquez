@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cwkc2moeigwje"
+path="res://.godot/imported/MatchBalloon_Revealed.wav-0e75634c47f985573a162a186d8f13f7.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/MatchBalloon_Revealed.wav"
+dest_files=["res://.godot/imported/MatchBalloon_Revealed.wav-0e75634c47f985573a162a186d8f13f7.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

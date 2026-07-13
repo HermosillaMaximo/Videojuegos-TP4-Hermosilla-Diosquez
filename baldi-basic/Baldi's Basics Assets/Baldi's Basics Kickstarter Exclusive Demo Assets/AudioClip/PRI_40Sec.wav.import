@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://45bjg0bgfq84"
+path="res://.godot/imported/PRI_40Sec.wav-0739fd83a956019aa61b5f3fc57c7242.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Kickstarter Exclusive Demo Assets/AudioClip/PRI_40Sec.wav"
+dest_files=["res://.godot/imported/PRI_40Sec.wav-0739fd83a956019aa61b5f3fc57c7242.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

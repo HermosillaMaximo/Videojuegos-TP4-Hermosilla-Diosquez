@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://fsqaa4j0kue0"
+path="res://.godot/imported/GrappleLoop.wav-c3c70c72514c60e678994667de8682ba.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Kickstarter Exclusive Demo Assets/AudioClip/GrappleLoop.wav"
+dest_files=["res://.godot/imported/GrappleLoop.wav-c3c70c72514c60e678994667de8682ba.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

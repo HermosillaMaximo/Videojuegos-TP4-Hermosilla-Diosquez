@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bpee0h1kampim"
+path="res://.godot/imported/PT_Congrats.wav-ac478be502d99abea92b72d565fcdb5f.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Kickstarter Exclusive Demo Assets/AudioClip/PT_Congrats.wav"
+dest_files=["res://.godot/imported/PT_Congrats.wav-ac478be502d99abea92b72d565fcdb5f.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

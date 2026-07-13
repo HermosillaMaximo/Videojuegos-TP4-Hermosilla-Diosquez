@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://7ucdbpgnx6fi"
+path="res://.godot/imported/ExaminationTable_Mesh.obj-0b55890a9e61311669025c04f72e520e.mesh"
+
+[deps]
+
+files=["res://.godot/imported/ExaminationTable_Mesh.obj-0b55890a9e61311669025c04f72e520e.mesh"]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/Mesh/ExaminationTable_Mesh.obj"
+dest_files=["res://.godot/imported/ExaminationTable_Mesh.obj-0b55890a9e61311669025c04f72e520e.mesh", "res://.godot/imported/ExaminationTable_Mesh.obj-0b55890a9e61311669025c04f72e520e.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dwa6nsvv7n1kv"
+path="res://.godot/imported/Loud noise 3.wav-77b13356465f76dce78fa9a9fafee1e1.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Birthday Bash Assets/AudioClip/Loud noise 3.wav"
+dest_files=["res://.godot/imported/Loud noise 3.wav-77b13356465f76dce78fa9a9fafee1e1.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

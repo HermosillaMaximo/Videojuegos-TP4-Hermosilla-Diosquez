@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b0ppe0d3yuwfg"
+path="res://.godot/imported/Combined Mesh (root_ scene) 5.obj-b4f488d86dd54b96912fb35b78b80a64.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Combined Mesh (root_ scene) 5.obj-b4f488d86dd54b96912fb35b78b80a64.mesh"]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Birthday Bash Assets/Mesh/Combined Mesh (root_ scene) 5.obj"
+dest_files=["res://.godot/imported/Combined Mesh (root_ scene) 5.obj-b4f488d86dd54b96912fb35b78b80a64.mesh", "res://.godot/imported/Combined Mesh (root_ scene) 5.obj-b4f488d86dd54b96912fb35b78b80a64.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

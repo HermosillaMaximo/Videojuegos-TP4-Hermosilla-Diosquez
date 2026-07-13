@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dkwtiqokt8hch"
+path="res://.godot/imported/GottaReap.wav-bcd0284670a04e6418626fd5bb83849f.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics - Challenges Demo Assets/AudioClip/GottaReap.wav"
+dest_files=["res://.godot/imported/GottaReap.wav-bcd0284670a04e6418626fd5bb83849f.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

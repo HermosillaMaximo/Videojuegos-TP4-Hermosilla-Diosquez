@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bmb2v8x8aukh"
+path="res://.godot/imported/BAL_Praise6.wav-1d3d927bbf816c7875828b93ac5ea669.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Classic Remastered Assets/AudioClip/BAL_Praise6.wav"
+dest_files=["res://.godot/imported/BAL_Praise6.wav-1d3d927bbf816c7875828b93ac5ea669.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

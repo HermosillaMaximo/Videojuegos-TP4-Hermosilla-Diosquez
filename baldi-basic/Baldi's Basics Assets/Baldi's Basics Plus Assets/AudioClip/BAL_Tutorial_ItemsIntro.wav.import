@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cxirfgif4k5ar"
+path="res://.godot/imported/BAL_Tutorial_ItemsIntro.wav-d3f6afa39faf24dd1b9e8b46da8c47c5.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/BAL_Tutorial_ItemsIntro.wav"
+dest_files=["res://.godot/imported/BAL_Tutorial_ItemsIntro.wav-d3f6afa39faf24dd1b9e8b46da8c47c5.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

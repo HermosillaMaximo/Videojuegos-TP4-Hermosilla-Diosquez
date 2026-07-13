@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://2fywf25me1wu"
+path="res://.godot/imported/CFT_Loop.wav-bdaafeb24fc8f20630e8e8e7a255ae1e.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Full Game Early Demo Assets/AudioClip/CFT_Loop.wav"
+dest_files=["res://.godot/imported/CFT_Loop.wav-bdaafeb24fc8f20630e8e8e7a255ae1e.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

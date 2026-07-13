@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://1cl3f6bds20o"
+path="res://.godot/imported/PT_Congrats.wav-5fd8a1d5d21c7052195a0856a0fef42b.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Classic Archive Assets/3-30-18 Prototype 2 Assets/AudioClip/PT_Congrats.wav"
+dest_files=["res://.godot/imported/PT_Congrats.wav-5fd8a1d5d21c7052195a0856a0fef42b.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

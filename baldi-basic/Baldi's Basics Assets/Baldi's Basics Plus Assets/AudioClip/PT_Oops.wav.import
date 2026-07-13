@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dc8a1ejh16xfi"
+path="res://.godot/imported/PT_Oops.wav-aee6383b1406dbeb6831e549d766488a.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/PT_Oops.wav"
+dest_files=["res://.godot/imported/PT_Oops.wav-aee6383b1406dbeb6831e549d766488a.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

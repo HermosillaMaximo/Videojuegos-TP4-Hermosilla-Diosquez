@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://d36sq7ac0ev8m"
+path="res://.godot/imported/Ben_Spit_SorryAdvance.wav-91a6ceaa80b4b4828cca3d7af908419d.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics - Challenges Demo Assets/AudioClip/Ben_Spit_SorryAdvance.wav"
+dest_files=["res://.godot/imported/Ben_Spit_SorryAdvance.wav-91a6ceaa80b4b4828cca3d7af908419d.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

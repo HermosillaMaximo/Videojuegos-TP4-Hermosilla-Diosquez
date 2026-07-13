@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bacqcqvbmtftw"
+path="res://.godot/imported/PowerBreaker_Motor_Loop.wav-a7881270cf1dccb26f90427556fa485f.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/PowerBreaker_Motor_Loop.wav"
+dest_files=["res://.godot/imported/PowerBreaker_Motor_Loop.wav-a7881270cf1dccb26f90427556fa485f.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cio2iwf2t88c7"
+path="res://.godot/imported/Ben_NeatTrick.wav-adf62d809bce455e198f64a3bf8f4f3c.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/Ben_NeatTrick.wav"
+dest_files=["res://.godot/imported/Ben_NeatTrick.wav-adf62d809bce455e198f64a3bf8f4f3c.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

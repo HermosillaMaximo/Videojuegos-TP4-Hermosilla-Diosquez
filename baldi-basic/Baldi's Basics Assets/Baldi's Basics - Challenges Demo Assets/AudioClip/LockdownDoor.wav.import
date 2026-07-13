@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://hnnsllidlimj"
+path="res://.godot/imported/LockdownDoor.wav-40a192fbe6dbda15cfd9af42daf3c658.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics - Challenges Demo Assets/AudioClip/LockdownDoor.wav"
+dest_files=["res://.godot/imported/LockdownDoor.wav-40a192fbe6dbda15cfd9af42daf3c658.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

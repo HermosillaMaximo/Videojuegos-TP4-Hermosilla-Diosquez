@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cudlhcp4c6rlm"
+path="res://.godot/imported/PRI_NoBullying.wav-fc2a097b6f40bbdb0a49ec0a11a3264a.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Birthday Bash Assets/AudioClip/PRI_NoBullying.wav"
+dest_files=["res://.godot/imported/PRI_NoBullying.wav-fc2a097b6f40bbdb0a49ec0a11a3264a.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

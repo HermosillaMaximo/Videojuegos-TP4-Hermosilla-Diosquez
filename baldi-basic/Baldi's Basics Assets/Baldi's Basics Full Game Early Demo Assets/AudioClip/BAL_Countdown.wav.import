@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://xugmyg141k1p"
+path="res://.godot/imported/BAL_Countdown.wav-0c383b82940df5ec99a12ca1c51c2a6f.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Full Game Early Demo Assets/AudioClip/BAL_Countdown.wav"
+dest_files=["res://.godot/imported/BAL_Countdown.wav-0c383b82940df5ec99a12ca1c51c2a6f.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

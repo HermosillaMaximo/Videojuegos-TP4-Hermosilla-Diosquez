@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://hvboqflehtfu"
+path="res://.godot/imported/CombinedMeshes_Desk_-453584.obj-6d1a22c7897a61bdfce44899081ddd73.mesh"
+
+[deps]
+
+files=["res://.godot/imported/CombinedMeshes_Desk_-453584.obj-6d1a22c7897a61bdfce44899081ddd73.mesh"]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Classic Assets/Mesh/CombinedMeshes_Desk_-453584.obj"
+dest_files=["res://.godot/imported/CombinedMeshes_Desk_-453584.obj-6d1a22c7897a61bdfce44899081ddd73.mesh", "res://.godot/imported/CombinedMeshes_Desk_-453584.obj-6d1a22c7897a61bdfce44899081ddd73.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

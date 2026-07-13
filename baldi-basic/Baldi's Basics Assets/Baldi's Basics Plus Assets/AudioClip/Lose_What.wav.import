@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bai5txgp7naxw"
+path="res://.godot/imported/Lose_What.wav-3ec0e997cd3e91a1583e77baa4a3647f.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/Lose_What.wav"
+dest_files=["res://.godot/imported/Lose_What.wav-3ec0e997cd3e91a1583e77baa4a3647f.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

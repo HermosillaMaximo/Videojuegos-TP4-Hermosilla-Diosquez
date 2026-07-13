@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://4t4x8dycnrmy"
+path="res://.godot/imported/Capsule.obj-b74e35765a771534eb886234d765cd95.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Capsule.obj-b74e35765a771534eb886234d765cd95.mesh"]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Classic Archive Assets/3-17-18 Prototype Assets/Mesh/Capsule.obj"
+dest_files=["res://.godot/imported/Capsule.obj-b74e35765a771534eb886234d765cd95.mesh", "res://.godot/imported/Capsule.obj-b74e35765a771534eb886234d765cd95.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

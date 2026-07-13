@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bfdapbgjoaix1"
+path="res://.godot/imported/Jon_Expel1.wav-b452a0a22806e4efdbf54190ea47f9e3.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Removed and Unused Assets/AudioClip/Jon_Expel1.wav"
+dest_files=["res://.godot/imported/Jon_Expel1.wav-b452a0a22806e4efdbf54190ea47f9e3.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

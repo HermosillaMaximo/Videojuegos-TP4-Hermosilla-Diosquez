@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bs02q247tnyn5"
+path="res://.godot/imported/BAL_CampingAddFire.wav-121c4418e1974cccbcaf7a8d24df6310.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Removed and Unused Assets/AudioClip/BAL_CampingAddFire.wav"
+dest_files=["res://.godot/imported/BAL_CampingAddFire.wav-121c4418e1974cccbcaf7a8d24df6310.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

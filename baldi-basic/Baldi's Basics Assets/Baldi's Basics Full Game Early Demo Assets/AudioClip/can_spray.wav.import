@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://clk73cngdf5ub"
+path="res://.godot/imported/can_spray.wav-ed5b9dcf433337c2731a96d77c7bb248.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Full Game Early Demo Assets/AudioClip/can_spray.wav"
+dest_files=["res://.godot/imported/can_spray.wav-ed5b9dcf433337c2731a96d77c7bb248.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

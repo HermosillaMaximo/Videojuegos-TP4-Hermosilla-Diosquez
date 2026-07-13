@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bty7xq1wgx4a3"
+path="res://.godot/imported/BAL_Wow.wav-964db9f40eb44b431c50ee599ef16126.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Kickstarter Exclusive Demo Assets/AudioClip/BAL_Wow.wav"
+dest_files=["res://.godot/imported/BAL_Wow.wav-964db9f40eb44b431c50ee599ef16126.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

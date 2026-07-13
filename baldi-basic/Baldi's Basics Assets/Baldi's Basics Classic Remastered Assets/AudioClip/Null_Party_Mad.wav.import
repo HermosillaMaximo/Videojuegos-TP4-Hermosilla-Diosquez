@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://5gttb00354i5"
+path="res://.godot/imported/Null_Party_Mad.wav-2d6cba68f611a278ffd827a56e839d52.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Classic Remastered Assets/AudioClip/Null_Party_Mad.wav"
+dest_files=["res://.godot/imported/Null_Party_Mad.wav-2d6cba68f611a278ffd827a56e839d52.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

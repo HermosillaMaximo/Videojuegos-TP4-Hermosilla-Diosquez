@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://jd0abg0swfxs"
+path="res://.godot/imported/PRI_NoStabbing.wav-0f5f05ddeba63372374d0b3bd93d03b2.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Removed and Unused Assets/AudioClip/PRI_NoStabbing.wav"
+dest_files=["res://.godot/imported/PRI_NoStabbing.wav-0f5f05ddeba63372374d0b3bd93d03b2.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

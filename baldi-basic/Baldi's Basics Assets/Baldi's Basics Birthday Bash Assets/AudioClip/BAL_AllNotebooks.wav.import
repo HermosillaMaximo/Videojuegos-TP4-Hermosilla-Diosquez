@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://vd3mgko6rdxk"
+path="res://.godot/imported/BAL_AllNotebooks.wav-6e5d8475c7d550cf7a271ad98eaf5a85.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Birthday Bash Assets/AudioClip/BAL_AllNotebooks.wav"
+dest_files=["res://.godot/imported/BAL_AllNotebooks.wav-6e5d8475c7d550cf7a271ad98eaf5a85.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

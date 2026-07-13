@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dkxgloqwp4r0p"
+path="res://.godot/imported/Elv_Running.wav-89a847ff1fa01fb4314878aaac984ee2.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Removed and Unused Assets/AudioClip/Elv_Running.wav"
+dest_files=["res://.godot/imported/Elv_Running.wav-89a847ff1fa01fb4314878aaac984ee2.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

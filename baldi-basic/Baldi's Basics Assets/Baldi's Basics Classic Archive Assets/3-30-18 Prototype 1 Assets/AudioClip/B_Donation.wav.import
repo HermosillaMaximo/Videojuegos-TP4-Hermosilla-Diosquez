@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cxiibtbcxgoql"
+path="res://.godot/imported/B_Donation.wav-e7e71d030df11a87adbbe04d3d63cbfa.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Classic Archive Assets/3-30-18 Prototype 1 Assets/AudioClip/B_Donation.wav"
+dest_files=["res://.godot/imported/B_Donation.wav-e7e71d030df11a87adbbe04d3d63cbfa.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

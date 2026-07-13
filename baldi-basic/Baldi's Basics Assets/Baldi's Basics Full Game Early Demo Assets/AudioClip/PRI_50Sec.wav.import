@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c22fnlnr0en5u"
+path="res://.godot/imported/PRI_50Sec.wav-522d5e71d6ab7bf4f2e2fadb290123ee.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Full Game Early Demo Assets/AudioClip/PRI_50Sec.wav"
+dest_files=["res://.godot/imported/PRI_50Sec.wav-522d5e71d6ab7bf4f2e2fadb290123ee.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dtf1sv8uq872x"
+path="res://.godot/imported/NoL_Nums_6.wav-1f71ba7df8db41656b45467732132c01.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Removed and Unused Assets/AudioClip/NoL_Nums_6.wav"
+dest_files=["res://.godot/imported/NoL_Nums_6.wav-1f71ba7df8db41656b45467732132c01.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

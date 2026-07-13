@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b1wbws54jh6k5"
+path="res://.godot/imported/polySurface2.obj-96aef0ac7da4770ac8c455428a5f5a93.mesh"
+
+[deps]
+
+files=["res://.godot/imported/polySurface2.obj-96aef0ac7da4770ac8c455428a5f5a93.mesh"]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Classic Archive Assets/3-22-18 Prototype Assets/Mesh/polySurface2.obj"
+dest_files=["res://.godot/imported/polySurface2.obj-96aef0ac7da4770ac8c455428a5f5a93.mesh", "res://.godot/imported/polySurface2.obj-96aef0ac7da4770ac8c455428a5f5a93.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

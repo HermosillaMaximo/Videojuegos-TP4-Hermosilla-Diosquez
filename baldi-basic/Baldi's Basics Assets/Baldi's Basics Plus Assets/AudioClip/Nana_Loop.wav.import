@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c862uolratmko"
+path="res://.godot/imported/Nana_Loop.wav-c1e53e2ecc19cc07bb31df336d99c0cf.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/Nana_Loop.wav"
+dest_files=["res://.godot/imported/Nana_Loop.wav-c1e53e2ecc19cc07bb31df336d99c0cf.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

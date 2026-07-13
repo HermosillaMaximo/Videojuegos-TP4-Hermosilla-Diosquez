@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://d1ikxkydfvotv"
+path="res://.godot/imported/GS_GottaSweep.wav-581cf9ec65b08e3ca3cbf000b9b23f59.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/GS_GottaSweep.wav"
+dest_files=["res://.godot/imported/GS_GottaSweep.wav-581cf9ec65b08e3ca3cbf000b9b23f59.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://csmn3d26ch3eb"
+path="res://.godot/imported/Creepy Old Computer.wav-30f6ea10b53eb80fa9de2b3dc51115e5.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Kickstarter Exclusive Demo Assets/AudioClip/Creepy Old Computer.wav"
+dest_files=["res://.godot/imported/Creepy Old Computer.wav-30f6ea10b53eb80fa9de2b3dc51115e5.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

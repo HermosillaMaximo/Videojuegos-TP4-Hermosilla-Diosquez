@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cqfsc3t2f5sc5"
+path="res://.godot/imported/BAL_ReadyOrNot.wav-8731b7e899abbb04d09d97cef4381a97.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Classic Remastered Assets/AudioClip/BAL_ReadyOrNot.wav"
+dest_files=["res://.godot/imported/BAL_ReadyOrNot.wav-8731b7e899abbb04d09d97cef4381a97.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

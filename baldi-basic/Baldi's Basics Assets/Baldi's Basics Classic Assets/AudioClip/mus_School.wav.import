@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c0aeoyxip3r11"
+path="res://.godot/imported/mus_School.wav-a475d2d7d7cb501ea1c90550fb2212ee.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Classic Assets/AudioClip/mus_School.wav"
+dest_files=["res://.godot/imported/mus_School.wav-a475d2d7d7cb501ea1c90550fb2212ee.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

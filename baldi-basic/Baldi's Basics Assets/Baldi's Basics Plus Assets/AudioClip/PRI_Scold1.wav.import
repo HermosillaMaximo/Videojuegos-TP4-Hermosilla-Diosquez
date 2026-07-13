@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cyodyvgi3b5f3"
+path="res://.godot/imported/PRI_Scold1.wav-3fc71f05fbbd53b1846b3dd3eecea96c.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/PRI_Scold1.wav"
+dest_files=["res://.godot/imported/PRI_Scold1.wav-3fc71f05fbbd53b1846b3dd3eecea96c.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://b2n1iw4vmcy4m"
+path="res://.godot/imported/PRI_KnowBetter.wav-ec588b65988910c2ff570edeef918a75.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Classic Archive Assets/3-28-18 Prototype 1 Assets/AudioClip/PRI_KnowBetter.wav"
+dest_files=["res://.godot/imported/PRI_KnowBetter.wav-ec588b65988910c2ff570edeef918a75.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

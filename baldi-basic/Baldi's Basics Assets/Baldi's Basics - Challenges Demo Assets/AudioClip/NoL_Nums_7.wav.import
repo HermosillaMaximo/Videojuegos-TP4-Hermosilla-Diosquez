@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cs1e1gyabp4pc"
+path="res://.godot/imported/NoL_Nums_7.wav-29c807b8e8c6db3090f1621ddc27c756.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics - Challenges Demo Assets/AudioClip/NoL_Nums_7.wav"
+dest_files=["res://.godot/imported/NoL_Nums_7.wav-29c807b8e8c6db3090f1621ddc27c756.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

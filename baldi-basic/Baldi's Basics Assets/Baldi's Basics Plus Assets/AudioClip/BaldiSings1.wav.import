@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cvib8usq4husn"
+path="res://.godot/imported/BaldiSings1.wav-d432f56da7f8b98d056a6f16b6df692c.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/BaldiSings1.wav"
+dest_files=["res://.godot/imported/BaldiSings1.wav-d432f56da7f8b98d056a6f16b6df692c.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bcjidfao4brbk"
+path="res://.godot/imported/BUL_GiveGreat.wav-fa2cbf5dd41e96fd8b8126da95984898.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Full Game Early Demo Assets/AudioClip/BUL_GiveGreat.wav"
+dest_files=["res://.godot/imported/BUL_GiveGreat.wav-fa2cbf5dd41e96fd8b8126da95984898.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

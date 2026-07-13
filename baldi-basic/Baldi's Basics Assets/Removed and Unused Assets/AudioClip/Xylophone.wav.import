@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://b6bvjansb0oc4"
+path="res://.godot/imported/Xylophone.wav-e9cb921e459cfb92d1e7cd6ed3edbfdc.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Removed and Unused Assets/AudioClip/Xylophone.wav"
+dest_files=["res://.godot/imported/Xylophone.wav-e9cb921e459cfb92d1e7cd6ed3edbfdc.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bh4nxte75ohic"
+path="res://.godot/imported/PRI_30Sec.wav-568e2c59db782c32be378f7f05d18e1d.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Classic Archive Assets/3-30-18 Prototype 1 Assets/AudioClip/PRI_30Sec.wav"
+dest_files=["res://.godot/imported/PRI_30Sec.wav-568e2c59db782c32be378f7f05d18e1d.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

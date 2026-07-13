@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dce4588yd3xjs"
+path="res://.godot/imported/ErrorScreen.wav-6623c6026844422fa8f6643b969fae0f.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Classic Remastered Assets/AudioClip/ErrorScreen.wav"
+dest_files=["res://.godot/imported/ErrorScreen.wav-6623c6026844422fa8f6643b969fae0f.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

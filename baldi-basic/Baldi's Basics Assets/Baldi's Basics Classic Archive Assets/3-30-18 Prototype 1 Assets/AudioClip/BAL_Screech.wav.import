@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://b82kq5dpuud02"
+path="res://.godot/imported/BAL_Screech.wav-5e7d75b4c1475adf02f2a0b99e4821de.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Classic Archive Assets/3-30-18 Prototype 1 Assets/AudioClip/BAL_Screech.wav"
+dest_files=["res://.godot/imported/BAL_Screech.wav-5e7d75b4c1475adf02f2a0b99e4821de.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dw6x6fyshqj2a"
+path="res://.godot/imported/NoL_MinutesLeft.wav-879d1c444c88b5267f2018e4a29b3560.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/NoL_MinutesLeft.wav"
+dest_files=["res://.godot/imported/NoL_MinutesLeft.wav-879d1c444c88b5267f2018e4a29b3560.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://tdfqhfoim3or"
+path="res://.godot/imported/Ben_WatchPro.wav-33a0624f3de6b3cde4d73f8637bd43d5.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics - Challenges Demo Assets/AudioClip/Ben_WatchPro.wav"
+dest_files=["res://.godot/imported/Ben_WatchPro.wav-33a0624f3de6b3cde4d73f8637bd43d5.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

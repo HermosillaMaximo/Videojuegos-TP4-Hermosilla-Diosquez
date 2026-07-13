@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://o0uffry25wc0"
+path="res://.godot/imported/SFX_EventStartBell.wav-bcb7a00483c251791f222b2a18c5089e.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Full Game Early Demo Assets/AudioClip/SFX_EventStartBell.wav"
+dest_files=["res://.godot/imported/SFX_EventStartBell.wav-bcb7a00483c251791f222b2a18c5089e.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://b087mcxd23pvv"
+path="res://.godot/imported/ComputerCount_6.wav-a2ad7951ce887112ebcbc5a4c213bd71.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/ComputerCount_6.wav"
+dest_files=["res://.godot/imported/ComputerCount_6.wav-a2ad7951ce887112ebcbc5a4c213bd71.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

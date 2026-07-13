@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://gervffh6sq1j"
+path="res://.godot/imported/PRI_NoDrinking.wav-9b5e0abdb5738a3a7f6fe92c43e8f6d6.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics - Challenges Demo Assets/AudioClip/PRI_NoDrinking.wav"
+dest_files=["res://.godot/imported/PRI_NoDrinking.wav-9b5e0abdb5738a3a7f6fe92c43e8f6d6.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

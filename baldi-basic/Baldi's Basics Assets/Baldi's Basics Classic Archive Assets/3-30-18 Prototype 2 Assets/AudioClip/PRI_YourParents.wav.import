@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://byv3l1yva1lng"
+path="res://.godot/imported/PRI_YourParents.wav-15c7a18aa635a0d214cfde3924f8f90e.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Classic Archive Assets/3-30-18 Prototype 2 Assets/AudioClip/PRI_YourParents.wav"
+dest_files=["res://.godot/imported/PRI_YourParents.wav-15c7a18aa635a0d214cfde3924f8f90e.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

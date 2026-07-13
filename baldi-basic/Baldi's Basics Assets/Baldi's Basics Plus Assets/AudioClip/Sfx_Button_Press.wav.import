@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cvd5brv4fcuu3"
+path="res://.godot/imported/Sfx_Button_Press.wav-f2a37c08eddfaf08e8ae76f1918509ac.sample"
+
+[deps]
+
+source_file="res://Baldi's Basics Assets/Baldi's Basics Plus Assets/AudioClip/Sfx_Button_Press.wav"
+dest_files=["res://.godot/imported/Sfx_Button_Press.wav-f2a37c08eddfaf08e8ae76f1918509ac.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
